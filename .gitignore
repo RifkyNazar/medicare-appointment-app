@@ -1,0 +1,41 @@
+# Local IDE and SDK configuration
+/.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Generated Android and Gradle artifacts
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Firebase configuration and local credentials
+google-services.json
+*firebase-adminsdk*.json
+*service-account*.json
+*service_account*.json
+.firebase/
+.firebaserc
+firebase-debug*.log
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+
+# Tutorial reference materials and app artwork awaiting license review
+/project223-main/
+/app/src/main/res/drawable-*/*.png
+/app/src/main/res/drawable/_329810.jpg
+local.properties
